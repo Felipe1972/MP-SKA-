@@ -1,0 +1,329 @@
+:host {
+  display: block;
+  height: 100vh;
+}
+
+.dashboard-layout {
+  display: flex;
+  height: 100%;
+  background: #2f3038;
+  color: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+.sidebar {
+  width: 72px;
+  background: #d8d8d8;
+  display: flex;
+  margin-left: 0px;
+  padding-top: 100px;   
+}
+
+.sidebar-icons {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;            
+  align-items: center;
+  width: 100%;
+}
+
+.home-icon-btn img {
+  width: 45px;
+  height: 45px;
+}
+
+.home-icon-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.icon-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.icon-btn img {
+  width: 26px;
+  height: 26px;
+}
+
+.main-content {
+  position: relative;
+  flex: 1;
+  background: #2f3038;
+  padding: 96px 80px 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Logo MP */
+
+.brand-overlay {
+  position: fixed;
+  top: 0;
+  left: 0px;
+  height: 64px;
+  width: 260px;
+  background: #21b355;
+  border-radius: 0 0 40px 0;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  z-index: 10;
+}
+
+.brand-mp {
+  font-size: 28px;
+  font-weight: 700;
+  margin-right: 8px;
+}
+
+.brand-text {
+  font-size: 16px;
+}
+
+/* Header */
+
+.content-header {
+  margin-top: 10px;
+  width: 100%;
+  position: relative;
+}
+
+
+
+.detail-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.title-text h1 {
+  margin: -10px 0 0;
+  font-size: 40px;
+  font-weight: 400;
+}
+
+.title-text h2 {
+  margin: 4px 0 0;
+  font-size: 26px;
+  font-weight: 400;
+}
+
+.back-button {
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 32px;
+  cursor: pointer;
+  margin-right: 32px;
+}
+
+.detail-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.detail-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 24px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: #ff1212;
+}
+
+.edit-btn {
+  background: #008cff;
+}
+
+/* Barra verde inferior */
+
+.bottom-bar {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  height: 14px;
+  width: 100%;
+  background: #21b355;
+}
+
+/* ===== ÁREA PRINCIPAL ===== */
+
+.metal-detail-section {
+  margin-top: 40px;
+}
+
+.metal-detail-layout {
+  display: flex;
+  gap: 40px;
+  align-items: stretch;
+}
+
+/* Card grande da chapa */
+
+.metal-detail-card {
+  width: 420px;
+  min-height: 240px;
+  border-radius: 28px;
+  background: #d8d8d8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 24px 24px;
+  color: #000000;
+}
+
+.metal-detail-image-wrapper {
+  width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.metal-detail-image {
+  max-width: 220px;
+  max-height: 180px;
+  object-fit: contain;
+}
+
+.detail-status-icon {
+  position: absolute;
+  right: 24px;
+  top: 18px;
+  width: 32px;
+  height: 32px;
+}
+
+.metal-detail-title {
+  font-size: 24px;
+  margin-top: 12px;
+}
+
+/* Box de informações */
+
+.metal-detail-info {
+  flex: 1;
+  background: #d8d8d8;
+  border-radius: 28px;
+  padding: 24px 28px;
+  color: #000000;
+  font-size: 18px;
+  margin-right: 600px;
+  
+}
+
+.metal-detail-info p {
+  margin: 4px 0;
+}
+
+/* Aviso embaixo */
+
+.metal-detail-alert {
+  margin-top: 110px;
+  padding-left: 100px;
+}
+
+.alert-card {
+  width: 600px;
+  max-width: 90%;
+  background: #d8d8d8;
+  border-radius: 24px;
+  padding: 16px 28px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 20px;
+  color: #000000;
+}
+
+.alert-icon {
+  width: 32px;
+  height: 32px;
+}
+
+.metal-detail-layout {
+  display: flex;
+  gap: 100px;      
+  justify-content: center;
+}
+
+/* Esquerda */
+.metal-detail-card {
+  flex-shrink: 0;
+  width: 520px;
+  margin-left: 140px;
+  padding-left: 10px;
+}
+
+/* Direita */
+.metal-detail-info {
+  flex-shrink: 0;
+  width: 480px;
+  margin-right: 100px;
+}
+
+
+
+
+
+/* Responsivo básico */
+
+@media (max-width: 1024px) {
+  .main-content {
+    padding: 96px 24px 40px;
+  }
+
+  .metal-detail-layout {
+    flex-direction: column;
+  }
+
+  .metal-detail-card {
+    width: 100%;
+  }
+
+  .metal-detail-info {
+    width: 100%;
+  }
+
+  .alert-card {
+    width: 100%;
+  }
+
+  .title-text h1 {
+    font-size: 32px;
+  }
+
+  .title-text h2 {
+    font-size: 22px;
+  }
+}

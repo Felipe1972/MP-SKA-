@@ -1,0 +1,135 @@
+<div class="dashboard-layout">
+  <aside class="sidebar">
+    <div class="sidebar-icons">
+      <button class="icon-btn">
+        <img src="assets/icons/user.png" alt="Usuário" />
+      </button>
+
+      <button class="icon-btn">
+        <img src="assets/icons/settings.png" alt="Configurações" />
+      </button>
+
+      <button
+        class="home-icon-btn icon-btn active"
+        type="button"
+        [routerLink]="['/']"
+      >
+        <img src="assets/icons/home.png" alt="Início" />
+      </button>
+
+      <button
+        class="icon-btn"
+        type="button"
+        [routerLink]="['/notificacoes']"
+      >
+        <img src="assets/icons/notification.png" alt="Notificações" />
+      </button>
+    </div>
+  </aside>
+
+
+  <main class="main-content">
+    <!-- Logo MP fixo -->
+    <div class="brand-overlay">
+      <span class="brand-mp">MP</span>
+      <span class="brand-text">Matéria Prima</span>
+    </div>
+
+    <!-- Header central com título e botão voltar -->
+    <header class="content-header">
+      <button
+        class="back-button"
+        type="button"
+        [routerLink]="['/materiais']"
+      >
+        &#8592;
+      </button>
+
+      <h1>Materiais</h1>
+    </header>
+
+    <!-- Subtítulo Chapas / Madeira -->
+    <div class="metal-header">
+      <div class="chapas-label">Chapas</div>
+      <div class="metal-label">Madeira</div>
+    </div>
+
+    <!-- GRID DE CARDS -->
+    <section class="metal-section">
+      <div class="metal-grid">
+        <!-- CARD 1 -->
+        <article class="metal-card">
+          <div class="metal-image-wrapper">
+            <img
+              src="assets/materiais/madeira-chapa.png"
+              alt="Chapa de Madeira"
+              class="metal-image"
+            />
+          </div>
+
+          <div class="metal-title">Chapa de Madeira</div>
+
+          <div class="metal-text">
+            <p><strong>Espessura:</strong> 7mm</p>
+            <p><strong>Tamanho:</strong> 2m X 1m</p>
+          </div>
+
+          <div class="stock-badge stock-ok">
+            211 EM ESTOQUE
+          </div>
+        </article>
+
+        <!-- CARD 2 -->
+        <article class="metal-card">
+          <div class="metal-image-wrapper">
+            <img
+              src="assets/materiais/madeira-chapa.png"
+              alt="Chapa de Madeira"
+              class="metal-image"
+            />
+          </div>
+
+          <div class="metal-title">Chapa de Madeira...</div>
+
+          <div class="metal-text">
+            <p><strong>Espessura:</strong> 3mm</p>
+            <p><strong>Tamanho:</strong> 1,30m X 1m</p>
+          </div>
+
+          <div class="stock-badge stock-ok">
+            167 EM ESTOQUE
+          </div>
+        </article>
+
+        <!-- CARD 3 -->
+        <article class="metal-card">
+          <div 
+        style="cursor: pointer"
+        [routerLink]="['/madeira-detalhe']"
+          class="metal-image-wrapper">
+            <img
+              src="assets/materiais/madeira-chapa.png"
+              alt="Chapa de Madeira"
+              class="metal-image"
+            />
+          </div>
+
+          <div class="metal-title">Chapa de Madeira 3</div>
+
+          <div class="metal-text">
+            <p><strong>Espessura:</strong> 5mm</p>
+            <p><strong>Tamanho:</strong> 2m X 1,30m</p>
+          </div>
+
+          <div class="stock-badge stock-ok">
+            295 EM ESTOQUE
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Barra verde inferior -->
+    <div class="bottom-bar"></div>
+  </main>
+</div>
+

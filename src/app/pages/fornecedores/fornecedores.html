@@ -1,0 +1,99 @@
+<div class="dashboard-layout">
+<aside class="sidebar">
+    <div class="sidebar-icons">
+      <button class="icon-btn">
+        <img src="assets/icons/user.png" alt="Usuário" />
+      </button>
+
+      <button class="icon-btn">
+        <img src="assets/icons/settings.png" alt="Configurações" />
+      </button>
+
+      <button
+        class="home-icon-btn"
+        type="button"
+        [routerLink]="['/']"
+      >
+        <img src="assets/icons/home.png" alt="Início" />
+      </button>
+
+      <button 
+        class="icon-btn"
+        type="button"
+        [routerLink]="['/notificacoes']"
+        >
+        <img src="assets/icons/notification.png" alt="Notificações" />
+      </button>
+    </div>
+  </aside>
+
+ 
+  <main class="main-content fornecedores-main">
+    <!-- Faixa verde superior com logo -->
+    <div class="brand-overlay">
+      <span class="brand-mp">MP</span>
+      <span class="brand-text">Matéria Prima</span>
+    </div>
+
+    <!-- Cabeçalho com seta e título -->
+    <header class="content-header">
+      <button class="back-button" type="button" [routerLink]="['/']">
+        &#8592;
+      </button>
+      <h1>Fornecedores</h1>
+    </header>
+
+    <!-- Cards de Fornecedores -->
+    <section class="suppliers-section">
+      <div class="suppliers-grid">
+        <!-- GERDAU -->
+        <article class="supplier-card">
+          <div class="supplier-logo-wrapper">
+            <img
+              src="assets/fornecedores/gerdau.png"
+              alt="Gerdau"
+              class="supplier-logo gerdau-logo"
+            />
+          </div>
+
+          <div class="supplier-name">GERDAU</div>
+
+          <div class="supplier-info">
+            <p>+55 51 981260180</p>
+            <p>Último Pedido:</p>
+            <p>100 Chapas de</p>
+            <p>Metal de 7mm</p>
+            <p>2m x 1m</p>
+            <p>11/08/2025</p>
+          </div>
+        </article>
+
+        <!-- XT MADEIRAS -->
+        <article class="supplier-card">
+          <div class="supplier-logo-wrapper">
+            <img
+              src="assets/fornecedores/xt-madeiras.png"
+              alt="XT Madeiras"
+              class="supplier-logo xt-logo"
+            />
+          </div>
+
+          <div class="supplier-name">XT Madeiras</div>
+
+          <div class="supplier-info">
+            <p>+55 51 985122009</p>
+            <p>Último Pedido:</p>
+            <p>180 Chapas de</p>
+            <p>Madeira de 5mm</p>
+            <p>2m x 1,30m</p>
+            <p>21/09/2025</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Faixa verde inferior -->
+    <div class="bottom-bar"></div>
+  </main>
+</div>
+

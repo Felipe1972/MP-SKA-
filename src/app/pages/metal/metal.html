@@ -1,0 +1,134 @@
+<div class="dashboard-layout">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-icons">
+      <button class="icon-btn">
+        <img src="assets/icons/user.png" alt="Usuário" />
+      </button>
+
+      <button class="icon-btn">
+        <img src="assets/icons/settings.png" alt="Configurações" />
+      </button>
+
+      <button
+        class="home-icon-btn"
+        type="button"
+        [routerLink]="['/']"
+      >
+        <img src="assets/icons/home.png" alt="Início" />
+      </button>
+
+      <button
+        class="icon-btn"
+        type="button"
+        [routerLink]="['/notificacoes']"
+      >
+        <img src="assets/icons/notification.png" alt="Notificações" />
+      </button>
+    </div>
+  </aside>
+
+  <!-- Conteúdo principal -->
+  <main class="main-content materiais-main">
+    <!-- Faixa verde superior com logo -->
+    <div class="brand-overlay">
+      <span class="brand-mp">MP</span>
+      <span class="brand-text">Matéria Prima</span>
+    </div>
+
+    <!-- Cabeçalho com seta e título -->
+    <header class="content-header">
+      <button class="back-button" type="button" [routerLink]="['/materiais']">
+        &#8592;
+      </button>
+      <h1>Materiais</h1>
+    </header>
+
+    <!-- Subtítulo “Chapas Metal” -->
+    <section class="metal-header">
+       <span class="chapas-label">Chapas</span><br />
+       <span class="metal-label">Metal</span>
+    </section>
+
+
+    <!-- Cards de chapas de metal -->
+    <section class="metal-section">
+      <div class="metal-grid">
+        <!-- Card 1 -->
+<!-- Card 1 -->
+<article
+  class="metal-card"
+  [routerLink]="['/metal/detalhe']"
+>
+  <div class="metal-image-wrapper">
+    <img
+      src="assets/materiais/metal-chapa.png"
+      alt="Chapa de Metal"
+      class="metal-image"
+    />
+  </div>
+
+  <div class="metal-title">Chapa de Metal</div>
+
+  <div class="metal-text">
+    <p><strong>Espessura:</strong> 7mm</p>
+    <p><strong>Tamanho:</strong> 2m X 1m</p>
+  </div>
+
+  <div class="stock-badge stock-danger">
+    98 EM ESTOQUE
+  </div>
+</article>
+
+
+        <!-- Card 2 -->
+        <article class="metal-card">
+          <div class="metal-image-wrapper">
+            <img
+              src="assets/materiais/metal-chapa.png"
+              alt="Chapa de Metal"
+              class="metal-image"
+            />
+          </div>
+
+          <div class="metal-title">Chapa de Metal...</div>
+
+          <div class="metal-text">
+            <p><strong>Espessura:</strong> 3mm</p>
+            <p><strong>Tamanho:</strong> 1,45m X 1m</p>
+          </div>
+
+          <div class="stock-badge stock-ok">
+            160 EM ESTOQUE
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="metal-card">
+          <div class="metal-image-wrapper">
+            <img
+              src="assets/materiais/metal-chapa.png"
+              alt="Chapa de Metal"
+              class="metal-image"
+            />
+          </div>
+
+          <div class="metal-title">Chapa de Metal...</div>
+
+          <div class="metal-text">
+            <p><strong>Espessura:</strong> 4mm</p>
+            <p><strong>Tamanho:</strong> 2m X 1,25m</p>
+          </div>
+
+          <div class="stock-badge stock-ok">
+            295 EM ESTOQUE
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Barra verde inferior -->
+    <div class="bottom-bar"></div>
+  </main>
+</div>
+

@@ -1,0 +1,112 @@
+<div class="dashboard-layout">
+  <!-- sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-icons">
+      <button class="icon-btn">
+        <img src="assets/icons/user.png" alt="Usuário" />
+      </button>
+
+      <button class="icon-btn">
+        <img src="assets/icons/settings.png" alt="Configurações" />
+      </button>
+
+      <button
+        class="home-icon-btn"
+        type="button"
+        [routerLink]="['/']"
+      >
+        <img src="assets/icons/home.png" alt="Início" />
+      </button>
+
+      <button
+        class="icon-btn"
+        type="button"
+        [routerLink]="['/notificacoes']"
+      >
+        <img src="assets/icons/notification.png" alt="Notificações" />
+      </button>
+    </div>
+  </aside>
+
+
+  <main class="main-content materiais-main metal-detail-main">
+    <!-- Faixa verde superior com logo -->
+    <div class="brand-overlay">
+      <span class="brand-mp">MP</span>
+      <span class="brand-text">Matéria Prima</span>
+    </div>
+
+    <!-- Cabeçalho com seta, título e subtítulo "Chapas" -->
+    <header class="content-header detail-header">
+      <div class="title-wrapper">
+        <!-- VOLTA PARA /mdf -->
+        <button class="back-button" type="button" [routerLink]="['/mdf']">
+          &#8592;
+        </button>
+
+        <div class="title-text">
+          <h1>Materiais</h1>
+          <h2>Chapas</h2>
+        </div>
+      </div>
+
+      <div class="detail-actions">
+        <button class="detail-btn delete-btn">Excluir</button>
+        <button class="detail-btn edit-btn">Editar</button>
+      </div>
+    </header>
+
+    <!-- Área principal: card grande + box de detalhes -->
+    <section class="metal-detail-section">
+      <div class="metal-detail-layout">
+        <!-- Card grande da chapa de MDF -->
+        <article class="metal-detail-card">
+          <div class="metal-detail-image-wrapper">
+            <img
+              src="assets/materiais/mdf-chapa.png"
+              alt="Chapa de MDF"
+              class="metal-detail-image"
+            />
+
+            <img
+              src="assets/materiais/status-warning.png"
+              alt="Estoque em atenção"
+              class="detail-status-icon"
+            />
+          </div>
+
+          <div class="metal-detail-title">Chapa de MDF</div>
+        </article>
+
+        <!-- Box de informações -->
+        <aside class="metal-detail-info">
+          <p><strong>Espessura:</strong> 3mm</p>
+          <p><strong>Tamanho:</strong> 1,30m X 1m</p>
+          <p><strong>No Estoque:</strong> 150</p>
+          <p><strong>Em produção:</strong> 40</p>
+          <p><strong>(20)</strong> Maquina a Laser 5<br />“Mesas”</p>
+          <p><strong>(20)</strong> Maquina a Laser 6<br />“Armário”</p>
+          <p><strong>Fornecedor:</strong> XT Madeiras</p>
+          <p><strong>Última Renovação:</strong> 15/06/2025</p>
+          <p><strong>Validade:</strong> 11/01/2028</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Aviso de estoque -->
+    <section class="metal-detail-alert">
+      <div class="alert-card">
+        <img
+          src="assets/materiais/status-warning.png"
+          alt="Alerta"
+          class="alert-icon"
+        />
+        <span>Restam menos de 150 unidades</span>
+      </div>
+    </section>
+
+    <!-- Barra verde inferior -->
+    <div class="bottom-bar"></div>
+  </main>
+</div>
+

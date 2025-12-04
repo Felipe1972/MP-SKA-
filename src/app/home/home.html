@@ -1,0 +1,170 @@
+<div class="dashboard-layout">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-icons">
+      <button class="icon-btn">
+        <img src="assets/icons/user.png" alt="Usuário" />
+      </button>
+
+      <button class="icon-btn">
+        <img src="assets/icons/settings.png" alt="Configurações" />
+      </button>
+
+      <button class="icon-btn active">
+        <img src="assets/icons/home.png" alt="Início" />
+      </button>
+
+      <button 
+        class="icon-btn"
+        type="button"
+        [routerLink]="['/notificacoes']"
+        >
+        <img src="assets/icons/notification.png" alt="Notificações" />
+      </button>
+    </div>
+  </aside>
+
+  <!-- Conteúdo principal -->
+  <main class="main-content">
+    <!-- Faixa verde superior com logo -->
+    <div class="brand-overlay">
+      <span class="brand-mp">MP</span>
+      <span class="brand-text">Matéria Prima</span>
+    </div>
+
+    <!-- Cabeçalho com seta e título -->
+    <header class="content-header">
+      <button class="back-button">&#8592;</button>
+      <h1>Controle de Materiais</h1>
+    </header>
+
+    <!-- Cards centrais -->
+<section class="cards">
+  <button
+    class="card"
+    type="button"
+    [routerLink]="['/materiais']"
+  >
+    <img
+      src="assets/icons/icon-materiais.png"
+      alt="Materiais"
+      class="card-icon"
+    />
+    <span class="card-title">Materiais</span>
+  </button>
+
+  <button
+    class="card"
+    type="button"
+    [routerLink]="['/fornecedores']"
+  >
+    <img
+      src="assets/icons/icon-fornecedores.png"
+      alt="Fornecedores"
+      class="card-icon"
+    />
+    <span class="card-title">Fornecedores</span>
+  </button>
+</section>
+
+    <!-- Faixa verde inferior -->
+    <div class="bottom-bar"></div>
+  </main>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <div class="dashboard-layout"> -->
+  <!-- Sidebar -->
+  <!-- <aside class="sidebar">
+    <div class="sidebar-top">
+      <button class="icon-btn">
+        <img src="assets/icons/user.png" alt="Usuário" />
+      </button>
+    </div>
+
+    <div class="sidebar-middle">
+      <button class="icon-btn">
+        <img src="assets/icons/settings.png" alt="Configurações" />
+      </button>
+
+      <button class="icon-btn active">
+        <img src="assets/icons/home.png" alt="Início" />
+      </button>
+    </div>
+
+    <div class="sidebar-bottom">
+      <button class="icon-btn">
+        <img src="assets/icons/notification.png" alt="Notificações" />
+      </button>
+    </div>
+  </aside> -->
+
+  <!-- Conteúdo principal -->
+  <!-- <main class="main-content"> -->
+    <!-- Faixa verde superior com logo -->
+    <!-- <div class="brand-overlay">
+      <span class="brand-mp">MP</span>
+      <span class="brand-text">Matéria Prima</span>
+    </div> -->
+
+    <!-- Cabeçalho com seta e título -->
+    <!-- <header class="content-header">
+      <button class="back-button">&#8592;</button>
+      <h1>Controle de Materiais</h1>
+    </header> -->
+
+    <!-- Cards centrais -->
+    <!-- <section class="cards">
+      <button class="card">
+        <img
+          src="assets/icons/icon-materiais.png"
+          alt="Materiais"
+          class="card-icon"
+        />
+        <span class="card-title">Materiais</span>
+      </button>
+
+      <button class="card">
+        <img
+          src="assets/icons/icon-fornecedores.png"
+          alt="Fornecedores"
+          class="card-icon"
+        />
+        <span class="card-title">Fornecedores</span>
+      </button>
+    </section> -->
+
+    <!-- Faixa verde inferior -->
+    <!-- <div class="bottom-bar"></div>
+  </main>
+</div> -->
+

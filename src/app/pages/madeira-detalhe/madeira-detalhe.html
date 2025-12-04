@@ -1,0 +1,103 @@
+<p>madeira-detalhe works!</p>
+<div class="dashboard-layout">
+  <aside class="sidebar">
+    <div class="sidebar-icons">
+      <button class="icon-btn">
+        <img src="assets/icons/user.png" alt="Usuário" />
+      </button>
+
+      <button class="icon-btn">
+        <img src="assets/icons/settings.png" alt="Configurações" />
+      </button>
+
+      <!-- Home -->
+      <button
+        class="home-icon-btn"
+        type="button"
+        [routerLink]="['/']"
+      >
+        <img src="assets/icons/home.png" alt="Início" />
+      </button>
+
+      <!-- Notificações -->
+      <button
+        class="icon-btn"
+        type="button"
+        [routerLink]="['/notificacoes']"
+      >
+        <img src="assets/icons/notification.png" alt="Notificações" />
+      </button>
+    </div>
+  </aside>
+
+  <!-- Conteúdo principal -->
+  <main class="main-content materiais-main metal-detail-main">
+    <!-- Faixa verde superior com logo -->
+    <div class="brand-overlay">
+      <span class="brand-mp">MP</span>
+      <span class="brand-text">Matéria Prima</span>
+    </div>
+
+    <!-- Cabeçalho com seta, título e subtítulo "Chapas" -->
+    <header class="content-header detail-header">
+      <div class="title-wrapper">
+        <!-- aqui volta para a LISTA de madeira -->
+        <button class="back-button" type="button" [routerLink]="['/madeira']">
+          &#8592;
+        </button>
+
+        <div class="title-text">
+          <h1>Materiais</h1>
+          <h2>Chapas</h2>
+        </div>
+      </div>
+
+      <div class="detail-actions">
+        <button class="detail-btn delete-btn">Excluir</button>
+        <button class="detail-btn edit-btn">Editar</button>
+      </div>
+    </header>
+
+ 
+    <section class="metal-detail-section">
+      <div class="metal-detail-layout">
+        <!-- Card grande da chapa de madeira -->
+        <article class="metal-detail-card">
+          <div class="metal-detail-image-wrapper">
+            <img
+              src="assets/materiais/madeira-chapa.png"
+              alt="Chapa de Madeira 3"
+              class="metal-detail-image"
+            />
+
+            <!-- status OK -->
+            <img
+              src="assets/materiais/status-ok.png"
+              alt="Em estoque"
+              class="detail-status-icon"
+            />
+          </div>
+
+          <div class="metal-detail-title">Chapa de Madeira 3</div>
+        </article>
+
+        <!-- Box de informações -->
+        <aside class="metal-detail-info">
+          <p><strong>Espessura:</strong> 5mm</p>
+          <p><strong>Tamanho:</strong> 2m X 1,30m</p>
+          <p><strong>No Estoque:</strong> 295</p>
+          <p><strong>Em produção:</strong> 40</p>
+          <p><strong>(20)</strong> Maquina a Laser 1<br />“Mesas De Cabeceira”</p>
+          <p><strong>(20)</strong> Maquina a Laser 3<br />“Banco”</p>
+          <p><strong>Fornecedor:</strong> XT Madeiras</p>
+          <p><strong>Última Renovação:</strong> 25/09/2025</p>
+          <p><strong>Validade:</strong> 19/01/2027</p>
+        </aside>
+      </div>
+    </section>
+
+
+    <!-- Barra verde inferior -->
+    <div class="bottom-bar"></div>
+  </main>
+</div>

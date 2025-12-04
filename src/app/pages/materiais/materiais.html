@@ -1,0 +1,121 @@
+<div class="dashboard-layout">
+  <aside class="sidebar">
+    <div class="sidebar-icons">
+      <button class="icon-btn">
+        <img src="assets/icons/user.png" alt="Usuário" />
+      </button>
+
+      <button class="icon-btn">
+        <img src="assets/icons/settings.png" alt="Configurações" />
+      </button>
+
+      <button
+       class="home-icon-btn"
+       type="button"
+       [routerLink]="['/']"
+       >
+       <img src="assets/icons/home.png" alt="Início" />
+       </button>
+
+
+      <button 
+        class="icon-btn"
+        type="button"
+        [routerLink]="['/notificacoes']"
+        >
+        <img src="assets/icons/notification.png" alt="Notificações" />
+      </button>
+    </div>
+  </aside>
+
+  <main class="main-content materiais-main">
+    <!-- Faixa verde superior com logo -->
+    <div class="brand-overlay">
+      <span class="brand-mp">MP</span>
+      <span class="brand-text">Matéria Prima</span>
+    </div>
+
+    <!-- Cabeçalho com seta e título -->
+    <header class="content-header">
+      <button class="back-button" type="button" [routerLink]="['/']">
+        &#8592;
+      </button>
+      <h1>Materiais</h1>
+    </header>
+
+    <!-- Seção: Chapas -->
+    <section class="materials-section">
+      <h2 class="section-title">Chapas</h2>
+
+      <div class="materials-grid">
+        <!-- Metal -->
+        <article
+        class="material-card"
+        [routerLink]="['/metal']"
+        >
+        <div class="material-image-wrapper">
+            <img
+            src="assets/materiais/metal-chapa.png"
+            alt="Chapa de Metal"
+            class="material-image"
+            />
+            <img
+            src="assets/materiais/status-danger.png"
+            alt="Estoque crítico"
+            class="status-icon"
+            />
+        </div>
+        <div class="material-name">Metal</div>
+        </article>
+
+        <!-- MDF -->
+        <article
+            class="material-card"
+            [routerLink]="['/mdf']"
+        >
+        <div class="material-image-wrapper">
+            <img
+            src="assets/materiais/mdf-chapa.png"
+            alt="Chapa de MDF"
+            class="material-image"
+            />
+
+    <!-- Ícone de alerta amarelo -->
+    <img
+      src="assets/materiais/status-warning.png"
+      alt="Estoque em atenção"
+      class="status-icon"
+    />
+  </div>
+
+  <div class="material-name">MDF</div>
+</article>
+
+
+        <!-- Madeira -->
+        <article 
+          class="category-card"
+            [routerLink]="['/madeira']"
+            class="material-card">
+          <div class="material-image-wrapper">
+            <img
+              src="assets/materiais/madeira-chapa.png"
+              alt="Chapa de Madeira"
+              class="material-image"
+            />
+            <img
+              src="assets/materiais/status-ok.png"
+              alt="Estoque ok"
+              class="status-icon"
+            />
+          </div>
+          <div class="material-name">Madeira</div>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- Faixa verde inferior -->
+    <div class="bottom-bar"></div>
+  </main>
+</div>

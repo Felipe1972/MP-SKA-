@@ -1,0 +1,268 @@
+:host {
+  display: block;
+  height: 100vh;
+}
+
+.dashboard-layout {
+  display: flex;
+  height: 100%;
+  background: #2f3038;
+  color: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+.sidebar {
+  width: 72px;
+  background: #d8d8d8;
+  display: flex;
+  margin-left: 0px;
+  padding-top: 100px;   
+}
+
+.sidebar-icons {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;            
+  align-items: center;
+  width: 100%;
+}
+
+.home-icon-btn img {
+  width: 45px;
+  height: 45px;
+}
+
+.home-icon-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+
+.icon-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.icon-btn img {
+  width: 26px;
+  height: 26px;
+}
+
+.icon-btn.active {
+  background: #2f3038; 
+}
+
+.main-content {
+  position: relative;
+  flex: 1;
+  background: #2f3038;
+  padding: 96px 80px 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Logo MP */
+
+.brand-overlay {
+  position: fixed;         
+  top: 0;
+  left: 0px;              
+  height: 64px;
+  width: 260px;
+  background: #21b355;
+  border-radius: 0 0 40px 0;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  z-index: 10;
+}
+
+.brand-mp {
+  font-size: 28px;
+  font-weight: 700;
+  margin-right: 8px;
+}
+
+.brand-text {
+  font-size: 16px;
+}
+
+/* Header */
+
+.content-header {
+  margin-top: 10px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.back-button {
+  position: absolute;
+  left: 0;
+  top: -10px;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 32px;
+  cursor: pointer;
+}
+
+.content-header h1 {
+  margin-top: -10px;
+  font-size: 40px;
+  font-weight: 400;
+}
+
+/* Barra verde inferior */
+
+.bottom-bar {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  height: 14px;
+  width: 100%;
+  background: #21b355;
+}
+
+
+
+/* Subtítulo “Chapas / Metal” à esquerda */
+
+.metal-header {
+  margin-top: 32px;
+  margin-left: 80px;
+}
+
+.chapas-label {
+  font-size: 26px;
+  font-weight: 400;   
+  color: white;
+}
+
+.metal-label {
+  font-size: 26px;
+  font-weight: 400;   
+  margin-left: 65px;  
+  color: white;
+    line-height: 1.9;
+}
+
+
+/* Cards */
+
+.metal-section {
+  margin-top: 15px;
+}
+
+.metal-grid {
+  display: flex;
+  justify-content: center;  
+  gap: 110px;                
+  flex-wrap: nowrap;
+  margin: 0 auto;           
+  width: 100%;
+  margin-top: 20px;
+}
+
+
+
+.metal-card {
+  width: 280px;
+  min-height: 360px;
+  border-radius: 28px;
+  background: #d8d8d8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 24px 24px;
+  color: #000000;
+}
+
+.metal-image-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.metal-image {
+  max-width: 160px;
+  max-height: 140px;
+  object-fit: contain;
+}
+
+.metal-title {
+  font-size: 22px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.metal-text {
+  width: 100%;
+  font-size: 18px;
+  padding-left: 35px;
+}
+
+.metal-text p {
+  margin: 2px 0;
+}
+
+/* Badge de estoque */
+
+.stock-badge {
+  margin-top: 18px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.stock-danger {
+  background: #ff1212;
+}
+
+.stock-ok {
+  background: #21b355;
+}
+
+/* Responsivo */
+
+@media (max-width: 1024px) {
+  .main-content {
+    padding: 96px 24px 40px;
+  }
+
+  .metal-header {
+    margin-left: 24px;
+  }
+
+  .metal-grid {
+    margin-left: 24px;
+    flex-wrap: wrap;
+  }
+
+  .content-header h1 {
+    font-size: 32px;
+  }
+}
